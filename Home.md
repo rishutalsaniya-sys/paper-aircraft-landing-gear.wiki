@@ -1,1 +1,3 @@
-Welcome to the paper-aircraft-landing-gear wiki!
+Paper airplanes are simple flying models, but they offer a great platform to explore real engineering concepts such as aerodynamics, weight distribution, and landing dynamics. Most paper airplanes focus only on flight and glide performance, with little attention given to how the aircraft lands.
+
+This project introduces a detachable, 3D-printable landing gear system along with a paper airplane designed for smooth landings, turning a basic paper model into a small experimental aircraft. The goal is not to add complexity, but to study how simple mechanical additions can improve landing behavior while keeping the system lightweight and practical.
