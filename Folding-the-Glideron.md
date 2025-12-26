@@ -1,0 +1,1 @@
+A well-crafted paper airplane is just as essential for a smooth landing as a precisely engineered 3D‑printed landing gear. That’s why I designed and folded the Glideron—a paper aircraft that glides across short distances and lands gracefully. It’s not built for long flights, but rather for brief, elegant journeys ideal for indoor environments
